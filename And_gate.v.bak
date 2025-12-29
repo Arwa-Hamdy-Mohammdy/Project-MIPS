@@ -1,0 +1,9 @@
+module And_gate(
+
+input And_gate_in1,
+input And_gate_in2,
+output And_gate_out
+);
+assign And_gate_out = And_gate_in1 & And_gate_in2;
+
+endmodule

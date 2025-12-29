@@ -1,0 +1,64 @@
+module IF_ID (
+    input  wire         clk,
+    input  wire         IF_ID_Write,
+// for control hazard
+    input  wire         Flush_Branch, 
+    input  wire         Flush_Jump,
+// inputs
+    input  wire [31:0]  Instruction,
+    input  wire [31:0]  PC_Counter_Input,
+// for jump & branch & lw
+    output reg  [31:0]  PC_Counter_Output,
+// for control unit
+    output reg  [5:0]   Op_Code,
+// for ALU control
+    output reg  [5:0]   IF_ID_Function_Code,
+// for register
+    output reg  [4:0]   Read_Register_1,
+    output reg  [4:0]   Read_Register_2,
+// for write back
+    output reg  [4:0]   IF_ID_Rd,
+
+// for hazard detection & forward unit
+    output reg  [4:0]   IF_ID_RS,
+    output reg  [4:0]   IF_ID_RT,
+
+// for jump & branch & lw 
+    output reg  [15:0]  Sign_Extend_Imm,
+    output reg  [25:0]  Jump_Offset
+
+);
+
+    always @(posedge clk) begin
+        if (Flush_Branch | Flush_Jump) begin
+            // On flush: insert a bubble (NOP) into IF/ID stage
+            PC_Counter_Output   <= 0;
+            Op_Code             <= 6'd0;
+            IF_ID_Function_Code <= 6'd0;
+            Read_Register_1     <= 5'd0;
+            Read_Register_2     <= 5'd0;
+            IF_ID_RS	        <= 5'd0;
+            IF_ID_RT            <= 5'd0;
+            IF_ID_Rd            <= 5'd0;
+            Sign_Extend_Imm     <= 16'd0;
+            Jump_Offset         <= 26'd0;
+
+        end
+        else if (IF_ID_Write) begin
+            // Normal operation ? capture instruction and PC
+            PC_Counter_Output   <= PC_Counter_Input;
+            Op_Code             <= Instruction[31:26];
+            Read_Register_1     <= Instruction[25:21];
+            Read_Register_2     <= Instruction[20:16];
+            IF_ID_RS            <= Instruction[25:21];
+            IF_ID_RT            <= Instruction[20:16];
+            IF_ID_Rd            <= Instruction[15:11];
+            Sign_Extend_Imm     <= Instruction[15:0];
+            Jump_Offset         <= Instruction[25:0];
+            IF_ID_Function_Code <= Instruction[5:0];
+
+        end
+        // else (IF_ID_Write == 0): hold previous values ? no assignment needed (regs retain value)
+    end
+
+endmodule

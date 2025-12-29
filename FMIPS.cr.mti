@@ -1,0 +1,183 @@
+C:/Users/dell/Desktop/FMIPS/data_mem.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/data_mem.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module data_memory
+
+Top level modules:
+	data_memory
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/control_unit.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/control_unit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module control_unit
+
+Top level modules:
+	control_unit
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/MUX_F1.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/MUX_F1.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module MUX_F1
+
+Top level modules:
+	MUX_F1
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/sign_extend.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/sign_extend.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module sign_extend
+
+Top level modules:
+	sign_extend
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/MUX_F2.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/MUX_F2.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module MUX_F2
+
+Top level modules:
+	MUX_F2
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/adder1.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/adder1.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module adder1
+
+Top level modules:
+	adder1
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/ALU_control.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/ALU_control.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ALU_control
+
+Top level modules:
+	ALU_control
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/ForwardingUnit.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/ForwardingUnit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ForwardingUnit
+
+Top level modules:
+	ForwardingUnit
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/inst_mem.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/inst_mem.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module data_memory
+
+Top level modules:
+	data_memory
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/mux2_1.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/mux2_1.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module mux2_1
+
+Top level modules:
+	mux2_1
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/branch_comparator.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/branch_comparator.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module branch_comparator
+
+Top level modules:
+	branch_comparator
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/concatenation.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/concatenation.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module Concatenation_28_32
+
+Top level modules:
+	Concatenation_28_32
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/MEM_WB.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/MEM_WB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module MEM_WB_Pipeline_Module
+
+Top level modules:
+	MEM_WB_Pipeline_Module
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/shift1.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/shift1.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module shift1
+
+Top level modules:
+	shift1
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/Top_module.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/Top_module.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module Top_Level_Module
+
+Top level modules:
+	Top_Level_Module
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/shift2.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/shift2.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module shift2
+
+Top level modules:
+	shift2
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/ID_EX.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/ID_EX.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ID_EX
+
+Top level modules:
+	ID_EX
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/ALU.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/ALU.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module alu
+
+Top level modules:
+	alu
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/EX_MEM.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/EX_MEM.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module EX_MEM
+
+Top level modules:
+	EX_MEM
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/PCAdder.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/PCAdder.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module PCAdder
+
+Top level modules:
+	PCAdder
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/And_gate.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/And_gate.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module And_gate
+
+Top level modules:
+	And_gate
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/IF_ID.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/IF_ID.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module IF_ID
+
+Top level modules:
+	IF_ID
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/register_file.v {1 {vlog -work work -stats=none {C:\Users\dell\Desktop\FMIPS\register_file.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module Register_Module
+
+Top level modules:
+	Register_Module
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/muxes_of_hazard_detection.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/muxes_of_hazard_detection.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module muxes_of_hazard_detection
+
+Top level modules:
+	muxes_of_hazard_detection
+
+} {} {}} {C:/Users/dell/Desktop/FMIPS/mux_Write Addr.v} {1 {vlog -work work -stats=none {C:/Users/dell/Desktop/FMIPS/mux_Write Addr.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module mux_Write_Addr
+
+Top level modules:
+	mux_Write_Addr
+
+} {} {}} C:/Users/dell/Desktop/FMIPS/hazard_detection_unit.v {1 {vlog -work work -stats=none C:/Users/dell/Desktop/FMIPS/hazard_detection_unit.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module Hazard_detection_unit
+
+Top level modules:
+	Hazard_detection_unit
+
+} {} {}}

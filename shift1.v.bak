@@ -1,0 +1,6 @@
+module shift1(
+    input  [25:0] shift1_in ,
+    output [27:0] shift1_out        
+);
+    assign shift1_out = shift1_in << 2 ;
+endmodule

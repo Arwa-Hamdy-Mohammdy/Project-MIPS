@@ -1,0 +1,26 @@
+module pc_reg (
+    input [31:0] pc_next ,
+    input        pc_write,
+    output reg [31:0] pc 
+);
+
+initial 
+
+begin
+
+ pc = 0;
+
+
+end
+
+
+always @(*) begin
+ 
+    if (pc_write)
+       pc <= pc_next    ;
+    else if (pc_write == 0) 
+       pc <= pc;
+
+end
+    
+endmodule

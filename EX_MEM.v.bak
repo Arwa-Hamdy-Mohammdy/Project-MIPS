@@ -1,0 +1,53 @@
+module EX_MEM (
+    input  wire        clk,
+
+    // ------ Control Signals (Inputs) ------
+    // Write back signals
+    input  wire        RegWrite_Input,
+    input  wire        MemtoReg_Input,
+    //memory signals
+    input  wire        MemRead_Input,
+    input  wire        MemWrite_Input,
+
+    // ------ Register Destination (Input) ------
+    input  wire [4:0]  ID_EX_MUX,
+
+    // ------ Data Inputs ------
+    input  wire [31:0] ALU_Result_Input,
+    // no need for zero input
+    input  wire [31:0] RT_32_Bit_Input,
+
+    // ------ Control Signals (Outputs) ------
+    // Write back signals
+    output reg         RegWrite_Output,
+    output reg         MemtoReg_Output,
+    //memory signals
+    output reg         MemRead_Output,
+    output reg         MemWrite_Output,
+
+    // ------ Forwarding + WB Outputs ------
+    output reg [4:0]   EX_MEM_RD,
+
+
+    // ------ Data Outputs ------
+    output reg [31:0]  ALU_Result_Output,
+    output reg [31:0]  RT_32_Bit_Output
+);
+
+always @(posedge clk) begin
+    // Control signals
+    RegWrite_Output        <= RegWrite_Input;
+    MemtoReg_Output        <= MemtoReg_Input;
+    MemRead_Output         <= MemRead_Input;
+    MemWrite_Output        <= MemWrite_Input;
+
+    // Register destination for forwarding and next stage
+    EX_MEM_RD    <= ID_EX_MUX;
+ 
+
+    // Data
+    ALU_Result_Output      <= ALU_Result_Input;
+    RT_32_Bit_Output       <= RT_32_Bit_Input;
+end
+
+endmodule

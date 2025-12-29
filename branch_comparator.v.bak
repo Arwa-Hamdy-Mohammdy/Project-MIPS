@@ -1,0 +1,10 @@
+module branch_comparator (
+    input  [31:0] data1,
+    input  [31:0] data2,
+    output        equal
+);
+
+assign equal = (data1 == data2);
+
+endmodule
+
